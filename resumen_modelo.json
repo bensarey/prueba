@@ -2,8 +2,8 @@
   "seed_grupo": 20,
   "modelo_elegido": "Random Forest ajustado",
   "mejores_hiperparametros": {
-    "model__max_depth": 12,
-    "model__min_samples_leaf": 15
+    "model__max_depth": 16,
+    "model__min_samples_leaf": 5
   },
   "metricas_base": {
     "Modelo": "Línea Base (Árbol max_depth=3)",
@@ -15,38 +15,38 @@
   },
   "metricas_elegido": {
     "Modelo": "Alternativo (Random Forest ajustado)",
-    "Accuracy": 0.6662,
-    "Precision_Popular": 0.6716,
-    "Recall_Popular": 0.7294,
-    "F1_Popular": 0.6993,
-    "ROC_AUC": 0.7266
+    "Accuracy": 0.6591,
+    "Precision_Popular": 0.6656,
+    "Recall_Popular": 0.722,
+    "F1_Popular": 0.6927,
+    "ROC_AUC": 0.7256
   },
   "matriz_confusion": [
     [
-      2565,
-      1750
+      2535,
+      1780
     ],
     [
-      1328,
-      3579
+      1364,
+      3543
     ]
   ],
   "top15_importancias": {
-    "kw_avg_avg": 0.06241,
-    "kw_max_avg": 0.0602,
-    "LDA_02": 0.04928,
-    "self_reference_avg_sharess": 0.04787,
-    "self_reference_min_shares": 0.0385,
-    "kw_min_avg": 0.0332,
-    "is_weekend": 0.03073,
-    "LDA_04": 0.02891,
-    "self_reference_max_shares": 0.0288,
-    "data_channel_is_entertainment": 0.0288,
-    "LDA_01": 0.027,
-    "LDA_00": 0.02469,
-    "kw_avg_min": 0.02361,
-    "kw_avg_max": 0.02308,
-    "multimedia_por_100_palabras": 0.02215
+    "kw_avg_avg": 0.04977,
+    "kw_max_avg": 0.04412,
+    "LDA_02": 0.03981,
+    "self_reference_avg_sharess": 0.03643,
+    "self_reference_min_shares": 0.03206,
+    "kw_avg_max": 0.02717,
+    "LDA_04": 0.02712,
+    "kw_min_avg": 0.02695,
+    "LDA_01": 0.02692,
+    "LDA_00": 0.02613,
+    "n_non_stop_unique_tokens": 0.02575,
+    "global_subjectivity": 0.02537,
+    "multimedia_por_100_palabras": 0.02513,
+    "kw_avg_min": 0.02498,
+    "n_unique_tokens": 0.02475
   },
   "columnas_raw": [
     "n_tokens_title",
